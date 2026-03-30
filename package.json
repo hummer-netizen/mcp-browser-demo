@@ -1,0 +1,21 @@
+{
+  "name": "mcp-browser-demo",
+  "version": "1.0.0",
+  "description": "MCP-powered browser automation demo using Playwright",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "demo": "node dist/demo.js",
+    "demo:live": "npm run build && npm run demo"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "playwright": "^1.52.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
